@@ -1,12 +1,8 @@
-&#x20;\<!--
-&#x20; KRAZYDEV — GitHub Profile README
-&#x20; Pour activer ce README, crée un dépôt public nommé exactement :
-&#x20; krazyman-off
-\-->
-
-\<p align="center">
-&#x20; \<img src="./assets/header-dark.svg" alt="KrazyDev — Independent Developer" width="100%">
-\</p>
+&#x20;\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
+&#x20; \<img src="./assets/header-dark.svg" alt="KrazyDev — independent software developer, systems engineering, Rust and cybersecurity" width="100%">
+\</picture>
 
 \<p align="center">
 &#x20; \<a href="[https://krazyman-off.github.io/krazydev-portfolio/](https://krazyman-off.github.io/krazydev-portfolio/)">Portfolio\</a> ·
@@ -16,197 +12,81 @@
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Rust-Systems%20Engineering-orange?style=flat-square&logo=rust](https://img.shields.io/badge/Rust-Systems%20Engineering-orange?style=flat-square\&logo=rust)" alt="Rust">
-&#x20; \<img src="[https://img.shields.io/badge/Cybersecurity-Defensive%20Security-red?style=flat-square&logo=shield](https://img.shields.io/badge/Cybersecurity-Defensive%20Security-red?style=flat-square\&logo=shield)" alt="Cybersecurity">
-&#x20; \<img src="[https://img.shields.io/badge/Python-Automation-blue?style=flat-square&logo=python](https://img.shields.io/badge/Python-Automation-blue?style=flat-square\&logo=python)" alt="Python">
-&#x20; \<img src="[https://img.shields.io/badge/Java-Minecraft%20Development-orange?style=flat-square&logo=openjdk](https://img.shields.io/badge/Java-Minecraft%20Development-orange?style=flat-square\&logo=openjdk)" alt="Java">
+&#x20; \<img src="[https://img.shields.io/badge/Rust-Systems%20Engineering-CE6B35?style=flat-square&logo=rust&logoColor=white](https://img.shields.io/badge/Rust-Systems%20Engineering-CE6B35?style=flat-square\&logo=rust\&logoColor=white)" alt="Rust">
+&#x20; \<img src="[https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square\&logo=python\&logoColor=white)" alt="Python">
+&#x20; \<img src="[https://img.shields.io/badge/C%2B%2B-Systems-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C%2B%2B-Systems-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" alt="C++">
+&#x20; \<img src="[https://img.shields.io/badge/Security-Defensive%20Engineering-8B5CF6?style=flat-square&logo=shield&logoColor=white](https://img.shields.io/badge/Security-Defensive%20Engineering-8B5CF6?style=flat-square\&logo=shield\&logoColor=white)" alt="Defensive security">
 \</p>
 
-# KrazyDev
+I'm **KrazyMan_off**, also known as **KrazyDev** — an independent developer focused on **Rust, systems engineering, infrastructure, defensive security and game development**.
 
-**KrazyMan_off · Independent Developer**
+I build software from the ground up: developer tools, automation, Discord systems, game infrastructure and experiments with local AI. I care about software that is **efficient, secure, maintainable and genuinely useful**.
 
-Je construis des logiciels, des infrastructures et des systèmes avec une attention particulière portée à la **performance, la sécurité, la fiabilité et la maintenabilité**.
+\<p align="center">⌁ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ⌁\</p>
 
-Je travaille principalement sur Rust, Python et Java, avec un intérêt particulier pour la programmation système, la cybersécurité défensive, l'automatisation, les infrastructures distribuées et le développement de jeux.
+## ⚙️ projects & tools i've shipped ‧₊˚
 
-Mon objectif : créer des projets utiles, robustes et évolutifs, plutôt que multiplier les fonctionnalités sans fondations solides.
+\<table>   \<tr>     \<td width="50%" valign="top">       \<h3>🧩 \<a href="[https://github.com/krazyman-off/KM-Plugins](https://github.com/krazyman-off/KM-Plugins)">KM-Plugins\</a>\</h3>       A collection of plugins and tools for Minecraft server environments.       \<ul>         \<li>KMAC — anti-cheat project.\</li>         \<li>KM-Login and server-side utilities.\</li>         \<li>Performance, moderation and server tooling.\</li>       \</ul>       \<sub>Public repository · Java · Minecraft server ecosystem\</sub>     \</td>     \<td width="50%" valign="top">       \<h3>🌐 \<a href="[https://github.com/krazyman-off/krazydev-portfolio](https://github.com/krazyman-off/krazydev-portfolio)">KrazyDev Portfolio\</a>\</h3>       My personal web space for presenting projects, experiments and development work.       \<ul>         \<li>Project showcase and technical information.\</li>         \<li>Custom interface and visual identity.\</li>         \<li>Central place for my work.\</li>       \</ul>       \<sub>Public repository · JavaScript · Web\</sub>     \</td>   \</tr>   \<tr>     \<td width="50%" valign="top">       \<h3>🛡️ Krazy Ops\</h3>       A security-focused Discord bot for server administration and community protection.       \<ul>         \<li>Anti-raid and moderation systems.\</li>         \<li>Member verification and role automation.\</li>         \<li>Event logs, configuration and dashboard.\</li>       \</ul>       \<sub>Private project · Python · Discord API · SQLite\</sub>     \</td>     \<td width="50%" valign="top">       \<h3>☁️ \<a href="[https://k-hosting.pages.dev](https://k-hosting.pages.dev)">K-Hosting\</a>\</h3>       A modular hosting platform designed around Rust services and agents.       \<ul>         \<li>\<code>kh-core\</code> — shared foundations.\</li>         \<li>\<code>kh-api\</code> — API layer.\</li>         \<li>\<code>kh-agent\</code> — execution agent.\</li>         \<li>\<code>kh-chief\</code> and \<code>kh-cli\</code> — orchestration and CLI.\</li>       \</ul>       \<sub>In development · Rust · Infrastructure\</sub>     \</td>   \</tr> \</table>
 
-\<p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\</p>
+> I would rather build a solid foundation and improve it than ship complexity for its own sake.
 
-## Projects I've built ‧₊˚
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### ⚙️ [Krazy Ops](https://discord.gg/45Dc3UZ726)
-
-Un bot Discord de gestion et de protection de serveurs.
-
-- Anti-raid et modération automatisée.
-- Vérification et protection des membres.
-- Logs, rôles, configuration et automatisation.
-- Dashboard web et gestion centralisée.
-- Architecture orientée sécurité et fiabilité.
-
-\<sub>Private project · Python · SQLite · Discord API\</sub>
-
-\</td> \<td width="50%" valign="top">
-
-### 🧩 [KM-Plugins](https://github.com/krazyman-off/KM-Plugins)
-
-Une suite de plugins destinés aux serveurs Minecraft.
-
-- KMAC — système anti-cheat.
-- KM-Login et gestion des permissions.
-- AntiBots et modération.
-- Maintenance et performances.
-- Outils de gestion et personnalisation.
-
-\<sub>Public repository · Java 17 · Paper · Spigot · Maven\</sub>
-
-\</td>
-\</tr>
-
-\<tr>
-\<td width="50%" valign="top">
-
-### 🌐 [KrazyDev Portfolio](https://krazyman-off.github.io/krazydev-portfolio/)
-
-Mon espace de présentation et de centralisation de projets.
-
-- Présentation de mes projets.
-- Stack technique et compétences.
-- Informations sur mes infrastructures.
-- Interface web personnalisée.
-
-\<sub>[Source code](https://github.com/krazyman-off/krazydev-portfolio) · HTML · CSS · JavaScript · Rust/Axum\</sub>
-
-\</td>
-\<td width="50%" valign="top">
-
-### ☁️ K-Hosting
-
-Une infrastructure de hosting conçue autour d'une architecture modulaire en Rust.
-
-- `kh-core` — composants fondamentaux.
-- `kh-api` — interface API.
-- `kh-agent` — agents d'exécution.
-- `kh-chief` — orchestration.
-- `kh-cli` — interface en ligne de commande.
-
-\<sub>In development · Rust · Cloud infrastructure\</sub>
-
-[Project website](https://k-hosting.pages.dev)
-
-\</td>
-\</tr>
-\</table>
-
-> Je préfère construire une base solide et la faire évoluer plutôt que multiplier les fonctionnalités au détriment de la qualité.
-
-## Currently building ‧₊˚
+## 🧪 currently building & exploring ‧₊˚
 
 \<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🦀 KM-Motor
-
-Un projet de proxy et de moteur Minecraft développé en Rust.
-
-L'objectif est de construire une infrastructure performante, modulaire et indépendante, avec un écosystème de composants dédiés.
-
-\<sub>In development · Rust · Systems programming\</sub>
-
-### 🧠 KrazyMan AI
-
-Exploration du développement d'une IA locale et de ses composants techniques.
-
-- Expérimentation de modèles compacts.
-- Optimisation de l'exécution CPU.
-- Architecture orientée Rust.
-- Réduction des ressources nécessaires.
-
-\<sub>Experimental · Local AI · Rust\</sub>
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🎮 Spirit Battlegrounds
-
-Un projet de jeu Roblox orienté combat.
-
-- Systèmes de combat.
-- Gestion des joueurs et des parties.
-- Logique serveur.
-- Sécurité et anti-cheat.
-
-\<sub>In development · Roblox · Game development\</sub>
-
-### 🔬 Security & Infrastructure
-
-Recherche et développement autour de la sécurité logicielle et des infrastructures.
-
-- Protection des applications.
-- Authentification et contrôle d'accès.
-- Sécurité des API.
-- Automatisation et observabilité.
-- Optimisation des performances.
-
-\<sub>Ongoing research · Defensive security\</sub>
-
-\</td>
-\</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🦀 Rust & systems engineering\</h3>
+&#x20;     Exploring Rust for high-performance services, networking, proxies, infrastructure and low-level tools.
+&#x20;     \<sub>Ongoing · Rust · Async systems · Networking\</sub>
+&#x20;     \<h3>🧠 KrazyMan AI\</h3>
+&#x20;     Experiments with local AI, compact models and efficient inference, with a Rust-first direction.
+&#x20;     \<sub>Experimental · Local AI · Model engineering\</sub>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🎮 Game development\</h3>
+&#x20;     Working on Minecraft and Roblox projects, including gameplay systems, server architecture and anti-cheat research.
+&#x20;     \<sub>Ongoing · Java · Rust · Roblox\</sub>
+&#x20;     \<h3>🔐 Defensive security\</h3>
+&#x20;     Studying secure application design, API protection, authentication, abuse prevention and infrastructure hardening.
+&#x20;     \<sub>Ongoing · Application security · Infrastructure\</sub>
+&#x20;   \</td>
+&#x20; \</tr>
 \</table>
 
-## My engineering principles ‧₊˚
+## 🧭 engineering principles ‧₊˚
 
-- **Security first** — penser aux abus et aux erreurs dès la conception.
-- **Performance matters** — mesurer avant d'optimiser.
-- **Less code, better code** — éviter les lignes et abstractions inutiles.
-- **Maintainability** — préférer une architecture simple et évolutive.
-- **Reliability** — tester et vérifier avant de déclarer une fonctionnalité terminée.
-- **Transparency** — documenter les décisions et les limites connues.
+- **Security first** — account for misuse and failure cases from the beginning.
+- **Measure before optimizing** — improve performance using evidence, not guesses.
+- **Less, but better** — avoid redundant code, needless dependencies and overengineering.
+- **Maintainability matters** — prefer clear designs that can evolve safely.
+- **Verify everything** — test changes before calling them complete.
+- **Build for the long term** — reliability is a feature, not an afterthought.
 
-## 🧰 Technical toolbox
+## 🧰 my toolbox ‧₊˚
 
-| Domain               | Technologies                                      |
-| -------------------- | ------------------------------------------------- |
-| Systems programming  | Rust, C, C++                                      |
-| Backend & automation | Python, Java, Rust                                |
-| Web development      | JavaScript, TypeScript, HTML, CSS                 |
-| Game development     | Roblox, Paper, Spigot                             |
-| Databases            | SQLite, SQL                                       |
-| Infrastructure       | Docker, GitHub Actions, Cloudflare                |
-| Rust ecosystem       | Tokio, Axum, Tower                                |
-| Security             | Secure coding, access control, defensive auditing |
+| Area                 | Technologies & interests                            |
+| -------------------- | --------------------------------------------------- |
+| Systems programming  | Rust, C, C++                                        |
+| Backend & automation | Rust, Python, Java                                  |
+| Web development      | JavaScript, TypeScript, HTML, CSS                   |
+| Game development     | Minecraft server development, Roblox                |
+| Data                 | SQL, SQLite                                         |
+| Infrastructure       | Cloudflare, Docker, GitHub Actions, hosting systems |
+| Rust ecosystem       | Tokio, Axum, async services, CLI tools              |
+| Security             | Secure coding, access control, defensive auditing   |
 
-## 🌑 Areas of interest
+## 🌌 outside the code ‧₊˚
 
-- Systems engineering and low-level programming.
-- Rust ecosystem and asynchronous architectures.
-- Defensive cybersecurity and application security.
-- AI engineering and local inference.
-- Distributed systems and hosting infrastructure.
-- Game engines, networking and anti-cheat systems.
-- Developer tools and automation.
-
-## 🔗 Find me elsewhere
+Game development, Minecraft, Roblox, AI systems, infrastructure design, UI experimentation and building tools that solve practical problems.
 
 \<p align="center">
 &#x20; \<a href="[https://krazyman-off.github.io/krazydev-portfolio/](https://krazyman-off.github.io/krazydev-portfolio/)">Portfolio\</a> ·
-&#x20; \<a href="[https://github.com/krazyman-off](https://github.com/krazyman-off)">GitHub\</a> ·
-&#x20; \<a href="[https://discord.gg/45Dc3UZ726](https://discord.gg/45Dc3UZ726)">Discord\</a>
+&#x20; \<a href="[https://github.com/krazyman-off?tab=repositories](https://github.com/krazyman-off?tab=repositories)">Open-source projects\</a> ·
+&#x20; \<a href="[https://discord.gg/45Dc3UZ726](https://discord.gg/45Dc3UZ726)">Discord community\</a>
 \</p>
 
-\<p align="center">
-&#x20; \<i>Building systems. Breaking assumptions. Improving everything.\</i>
-&#x20; \<br>
-&#x20; \<b>— KrazyDev / KrazyMan_off\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="./assets/footer-dark.svg" alt="KrazyDev — End of profile" width="100%">
-\</p>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+&#x20; \<img src="./assets/footer-dark.svg" alt="KrazyDev — Build. Secure. Optimize." width="100%">
+\</picture>
