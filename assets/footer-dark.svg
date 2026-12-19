@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="120" viewBox="0 0 1280 120" role="img" aria-label="KrazyDev — Build it. Break it. Prove it holds.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.5" stop-color="#0a0a0c"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="120" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1280" height="1" fill="#1f1f25"/>
+  <rect x="512" y="0" width="256" height="1" fill="#ef4444"/>
+
+  <text x="640" y="58" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="17" letter-spacing="1.2" fill="#ededf0">Build it. Break it. Prove it holds.</text>
+
+  <text x="640" y="84" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Consolas, monospace" font-size="11" letter-spacing="2" fill="#5b5b64">KRAZYDEV · KRAZYMAN_OFF · KRAZY STUDIO</text>
+</svg>
