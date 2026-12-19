@@ -133,4 +133,3 @@ Game development, Minecraft, Roblox, AI systems, infrastructure design, UI exper
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
   <img src="./assets/footer-dark.svg" alt="KrazyDev — Build. Secure. Optimize." width="100%">
 </picture>
-
