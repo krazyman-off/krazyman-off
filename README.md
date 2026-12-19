@@ -335,10 +335,33 @@ Rate limiting, connection-level anti-flood, Turnstile or local proof-of-work cap
 Minecraft and Roblox, packet captures at 2am, local AI, infrastructure diagrams, UI experiments, anime, and the quiet satisfaction of watching a stress test finally fail where it should.
 
 <details>
-<summary>📊 Optional GitHub stats</summary>
+<summary>📊 stats &amp; by the numbers</summary>
 
-<!-- Third-party stats are optional; remote images may sometimes be unavailable. -->
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=krazyman-off&amp;layout=compact&amp;hide_border=true" alt="GitHub language statistics (third-party service)" />
+**By the numbers** — public GitHub cards only see public repositories, so here is the rest:
+
+| Metric | Value |
+|---|---|
+| Shipping since | 2023 — 2026 (3 years) |
+| Flagship bot | Krazy Studio Bot / Krazy Ops — 12 cogs, 60k+ lines, 2 SQLite WAL databases |
+| Minecraft suite | 12 KM-Plugins modules + KM-Bootloader |
+| Krypton engine | 212 Rust tests · 284 Python tests · 39/39 adversarial scripts · 44 defects found and fixed |
+| Krypton quality study | NIST SP 800-22: 109/110 (99.1 %) · avalanche 50.00 % over 10⁶ trials |
+| Published package | `krypton-rs` 0.8.7 on PyPI (2026-12-18) |
+| Live on the web | Portfolio · Kryum · Krazy Scope · krypton-rs.pages.dev |
+
+**Public GitHub cards** — third-party service; Rust, Python and Java work lives mostly in private repositories, so these numbers under-report the real work:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=krazyman-off&amp;show_icons=true&amp;theme=dark&amp;bg_color=0d0d11&amp;title_color=ef4444&amp;text_color=e4e4e7&amp;icon_color=ef4444&amp;border_color=26262d&amp;hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api?username=krazyman-off&amp;show_icons=true&amp;theme=default&amp;bg_color=ffffff&amp;title_color=b91c1c&amp;text_color=18181b&amp;icon_color=b91c1c&amp;border_color=e4e4e7&amp;hide_border=true">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=krazyman-off&amp;show_icons=true&amp;hide_border=true" alt="KrazyMan_off GitHub statistics (third-party service, public repositories only)">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=krazyman-off&amp;layout=compact&amp;langs_count=6&amp;theme=dark&amp;bg_color=0d0d11&amp;title_color=ef4444&amp;text_color=e4e4e7&amp;border_color=26262d&amp;hide_border=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=krazyman-off&amp;layout=compact&amp;langs_count=6&amp;theme=default&amp;bg_color=ffffff&amp;title_color=b91c1c&amp;text_color=18181b&amp;border_color=e4e4e7&amp;hide_border=true">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=krazyman-off&amp;layout=compact&amp;hide_border=true" alt="KrazyMan_off top languages on public repositories (third-party service)">
+</picture>
 </details>
 
 <p align="center">
