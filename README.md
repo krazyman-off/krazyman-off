@@ -1,8 +1,8 @@
-<!-- KrazyDev GitHub profile · artwork authored in assets/ (header & footer, light + dark) -->
+<!-- KrazyMan_off GitHub profile · artwork authored in assets/ (header & footer, light + dark) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img src="./assets/header-light.svg" alt="KrazyDev — KrazyMan_off (Sasha): Rust, systems engineering, cybersecurity, isolation and Minecraft infrastructure." width="100%">
+  <img src="./assets/header-light.svg" alt="KrazyMan_off (Sasha): Rust, systems engineering, cybersecurity, isolation and Minecraft infrastructure." width="100%">
 </picture>
 
 <p align="center">
@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Post--Quantum-ML--KEM%20%2F%20ML--DSA-0F766E?style=flat-square&logo=rust&logoColor=white" alt="Post-quantum cryptography">
 </p>
 
-I'm **KrazyMan_off** — **KrazyDev**, or just **Sasha**. For three years I've been shipping and then attacking my own systems: Rust services, Python bots, Java plugins, Windows sandboxes, post-quantum cryptography and the hosting that keeps all of it alive. I build software from the ground up, isolate it properly, and assume someone will try to break it on a Sunday at 4am.
+I'm **KrazyMan_off** — or just **Sasha** if you prefer. For three years I've been shipping and then attacking my own systems: Rust services, Python bots, Java plugins, Windows sandboxes, post-quantum cryptography and the hosting that keeps all of it alive. I build software from the ground up, isolate it properly, and assume someone will try to break it on a Sunday at 4am.
 
 What I care about: **real isolation over declared isolation**, cryptography that is justified primitive by primitive, and infrastructure that keeps serving while it is being flooded.&nbsp;♡
 
@@ -373,5 +373,5 @@ Minecraft and Roblox, packet captures at 2am, local AI, infrastructure diagrams,
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
-  <img src="./assets/footer-dark.svg" alt="KrazyDev — Build it. Break it. Prove it holds." width="100%">
+  <img src="./assets/footer-dark.svg" alt="KrazyMan_off — Build it. Break it. Prove it holds." width="100%">
 </picture>
